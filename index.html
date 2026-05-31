@@ -1,0 +1,1700 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solution Architect Learning Portal | End-to-End Architecture Guide</title>
+    <meta name="description" content="Interactive learning portal for Solution Architects - covering Application, Middleware, Infrastructure, Cloud, and DevOps layers">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-icon">
+                <svg viewBox="0 0 100 100" class="loading-svg">
+                    <circle cx="50" cy="50" r="45" class="loading-circle"></circle>
+                    <path d="M50 15 L50 85 M15 50 L85 50 M25 25 L75 75 M75 25 L25 75" class="loading-cross"></path>
+                </svg>
+            </div>
+            <h2>Solution Architect Portal</h2>
+            <p>กำลังโหลดเนื้อหา...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="main-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="brand-icon">SA</div>
+                <span>SA Learning Portal</span>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+                <a href="#architecture" class="nav-link" data-section="architecture">Architecture Layers</a>
+                <a href="#project-types" class="nav-link" data-section="project-types">Project Types</a>
+                <a href="#cloud" class="nav-link" data-section="cloud">Cloud & Infra</a>
+                <a href="#middleware" class="nav-link" data-section="middleware">Middleware</a>
+                <a href="#roadmap" class="nav-link" data-section="roadmap">Learning Path</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">🏗️ End-to-End Architecture Guide</div>
+            <h1>Solution Architect<br><span class="gradient-text">Learning Portal</span></h1>
+            <p class="hero-subtitle">
+                เข้าใจภาพรวม Architecture ตั้งแต่ Application ถึง Infrastructure<br>
+                ครอบคลุมงาน Migration, Transformation, Re-design & New Application
+            </p>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">Architecture Layers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Project Types</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Technologies</div>
+                </div>
+            </div>
+            <a href="#architecture" class="hero-cta">
+                เริ่มเรียนรู้
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Architecture Layers Section -->
+    <section id="architecture" class="section architecture-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">📐 Foundation</div>
+                <h2>Architecture Layers <span class="gradient-text">Overview</span></h2>
+                <p>ทำความเข้าใจ 6 Layers หลักที่ประกอบกันเป็น Enterprise Architecture</p>
+            </div>
+
+            <!-- Interactive Architecture Diagram -->
+            <div class="arch-diagram-container">
+                <div class="arch-diagram" id="arch-diagram">
+                    <!-- Layer 1: Client/Frontend -->
+                    <div class="arch-layer" data-layer="client" id="layer-client">
+                        <div class="layer-header">
+                            <div class="layer-icon">🖥️</div>
+                            <div class="layer-title">
+                                <h3>Layer 1: Client / Frontend</h3>
+                                <span class="layer-tag your-strength">✅ คุณเก่งส่วนนี้</span>
+                            </div>
+                            <button class="layer-expand" aria-label="Expand layer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                        </div>
+                        <div class="layer-content">
+                            <div class="layer-desc">
+                                <p>ส่วนที่ผู้ใช้งานมองเห็นและโต้ตอบโดยตรง ครอบคลุม Web Browser, Mobile App, Desktop App</p>
+                            </div>
+                            <div class="tech-grid">
+                                <div class="tech-card">
+                                    <div class="tech-icon">⚛️</div>
+                                    <h4>Web Frontend</h4>
+                                    <ul>
+                                        <li>React / Angular / Vue.js</li>
+                                        <li>Next.js / Nuxt.js (SSR)</li>
+                                        <li>HTML5 / CSS3 / JavaScript</li>
+                                        <li>Progressive Web Apps (PWA)</li>
+                                    </ul>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">📱</div>
+                                    <h4>Mobile</h4>
+                                    <ul>
+                                        <li>Native: Swift/Kotlin</li>
+                                        <li>Cross-platform: Flutter/React Native</li>
+                                        <li>Hybrid: Ionic/Capacitor</li>
+                                    </ul>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">🔗</div>
+                                    <h4>API Communication</h4>
+                                    <ul>
+                                        <li>REST API (JSON/XML)</li>
+                                        <li>GraphQL</li>
+                                        <li>WebSocket (Real-time)</li>
+                                        <li>gRPC-Web</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Connection Arrow -->
+                    <div class="layer-connection">
+                        <div class="connection-line"></div>
+                        <div class="connection-label">HTTP/HTTPS, WebSocket, gRPC</div>
+                    </div>
+
+                    <!-- Layer 2: API Gateway / Load Balancer -->
+                    <div class="arch-layer" data-layer="gateway" id="layer-gateway">
+                        <div class="layer-header">
+                            <div class="layer-icon">🚪</div>
+                            <div class="layer-title">
+                                <h3>Layer 2: API Gateway / Load Balancer</h3>
+                                <span class="layer-tag need-learn">📚 ต้องเรียนรู้เพิ่ม</span>
+                            </div>
+                            <button class="layer-expand" aria-label="Expand layer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                        </div>
+                        <div class="layer-content">
+                            <div class="layer-desc">
+                                <p><strong>ทำหน้าที่เป็น "ประตูหน้า" ของระบบ</strong> — รับ request จาก client, กระจาย traffic, จัดการ authentication, rate limiting, caching</p>
+                            </div>
+                            <div class="tech-grid">
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">🌐</div>
+                                    <h4>API Gateway</h4>
+                                    <ul>
+                                        <li><strong>Kong</strong> — Open source, plugin-based</li>
+                                        <li><strong>AWS API Gateway</strong> — Serverless, managed</li>
+                                        <li><strong>Azure API Management</strong></li>
+                                        <li><strong>Apigee (Google)</strong> — Enterprise grade</li>
+                                        <li><strong>Spring Cloud Gateway</strong> — Java ecosystem</li>
+                                    </ul>
+                                    <div class="key-concept">
+                                        <strong>📌 หน้าที่หลัก:</strong> Routing, Authentication, Rate Limiting, Request/Response Transformation, Caching, Logging
+                                    </div>
+                                </div>
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">⚖️</div>
+                                    <h4>Load Balancer</h4>
+                                    <ul>
+                                        <li><strong>L4 (Transport)</strong> — TCP/UDP level</li>
+                                        <li><strong>L7 (Application)</strong> — HTTP level</li>
+                                        <li><strong>Nginx / HAProxy</strong> — On-premise</li>
+                                        <li><strong>AWS ALB/NLB</strong> — Cloud managed</li>
+                                        <li><strong>F5 BIG-IP</strong> — Enterprise hardware</li>
+                                    </ul>
+                                    <div class="key-concept">
+                                        <strong>📌 Algorithms:</strong> Round Robin, Least Connections, IP Hash, Weighted
+                                    </div>
+                                </div>
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">🛡️</div>
+                                    <h4>Security Layer</h4>
+                                    <ul>
+                                        <li><strong>WAF</strong> — Web Application Firewall</li>
+                                        <li><strong>DDoS Protection</strong></li>
+                                        <li><strong>SSL/TLS Termination</strong></li>
+                                        <li><strong>OAuth 2.0 / JWT</strong> validation</li>
+                                        <li><strong>CDN</strong> — CloudFront, Cloudflare</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="layer-connection">
+                        <div class="connection-line"></div>
+                        <div class="connection-label">Internal Network, Service Discovery</div>
+                    </div>
+
+                    <!-- Layer 3: Application / Backend -->
+                    <div class="arch-layer" data-layer="application" id="layer-application">
+                        <div class="layer-header">
+                            <div class="layer-icon">⚙️</div>
+                            <div class="layer-title">
+                                <h3>Layer 3: Application / Backend Services</h3>
+                                <span class="layer-tag your-strength">✅ คุณเก่งส่วนนี้</span>
+                            </div>
+                            <button class="layer-expand" aria-label="Expand layer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                        </div>
+                        <div class="layer-content">
+                            <div class="layer-desc">
+                                <p>Business Logic Layer — หัวใจของระบบที่ประมวลผล business rules ทั้งหมด</p>
+                            </div>
+                            <div class="tech-grid">
+                                <div class="tech-card">
+                                    <div class="tech-icon">☕</div>
+                                    <h4>Java Ecosystem</h4>
+                                    <ul>
+                                        <li>Spring Boot / Spring Cloud</li>
+                                        <li>Jakarta EE (เดิม Java EE)</li>
+                                        <li>Quarkus / Micronaut (Cloud Native)</li>
+                                        <li>GraalVM Native Image</li>
+                                    </ul>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">🏗️</div>
+                                    <h4>Architecture Patterns</h4>
+                                    <ul>
+                                        <li><strong>Monolithic</strong> — Single deployable unit</li>
+                                        <li><strong>Microservices</strong> — Independent services</li>
+                                        <li><strong>SOA</strong> — Service-Oriented Architecture</li>
+                                        <li><strong>Event-Driven</strong> — Async communication</li>
+                                        <li><strong>Serverless</strong> — FaaS (Function as a Service)</li>
+                                    </ul>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">🔄</div>
+                                    <h4>Design Patterns</h4>
+                                    <ul>
+                                        <li>CQRS (Command Query Separation)</li>
+                                        <li>Event Sourcing</li>
+                                        <li>Saga Pattern (Distributed Tx)</li>
+                                        <li>Circuit Breaker</li>
+                                        <li>Sidecar / Ambassador</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="layer-connection">
+                        <div class="connection-line"></div>
+                        <div class="connection-label">Message Queue, Event Bus, Direct Call</div>
+                    </div>
+
+                    <!-- Layer 4: Middleware / Integration -->
+                    <div class="arch-layer" data-layer="middleware" id="layer-middleware">
+                        <div class="layer-header">
+                            <div class="layer-icon">🔌</div>
+                            <div class="layer-title">
+                                <h3>Layer 4: Middleware / Integration</h3>
+                                <span class="layer-tag need-learn">📚 ต้องเรียนรู้เพิ่ม</span>
+                            </div>
+                            <button class="layer-expand" aria-label="Expand layer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                        </div>
+                        <div class="layer-content">
+                            <div class="layer-desc">
+                                <p><strong>เปรียบเสมือน "กาว" ที่เชื่อมต่อระบบต่างๆ เข้าด้วยกัน</strong> — Message Queue, ESB, Cache, Service Mesh ทำให้ระบบสื่อสารกันได้อย่างมีประสิทธิภาพ</p>
+                            </div>
+                            <div class="tech-grid">
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">📨</div>
+                                    <h4>Message Queue / Event Streaming</h4>
+                                    <ul>
+                                        <li><strong>Apache Kafka</strong> — High throughput, event streaming</li>
+                                        <li><strong>RabbitMQ</strong> — Traditional message broker</li>
+                                        <li><strong>AWS SQS/SNS</strong> — Managed queue/pub-sub</li>
+                                        <li><strong>Azure Service Bus</strong></li>
+                                        <li><strong>Google Pub/Sub</strong></li>
+                                    </ul>
+                                    <div class="key-concept">
+                                        <strong>📌 เมื่อไหร่ใช้:</strong> Async processing, Decouple services, Event-driven architecture, Peak load buffering
+                                    </div>
+                                </div>
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">🗄️</div>
+                                    <h4>Caching Layer</h4>
+                                    <ul>
+                                        <li><strong>Redis</strong> — In-memory data store</li>
+                                        <li><strong>Memcached</strong> — Simple key-value cache</li>
+                                        <li><strong>Hazelcast</strong> — Distributed cache (Java)</li>
+                                        <li><strong>ElastiCache (AWS)</strong></li>
+                                    </ul>
+                                    <div class="key-concept">
+                                        <strong>📌 Cache Strategies:</strong> Cache-Aside, Write-Through, Write-Behind, Read-Through
+                                    </div>
+                                </div>
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">🕸️</div>
+                                    <h4>Service Mesh & ESB</h4>
+                                    <ul>
+                                        <li><strong>Istio</strong> — Service mesh for K8s</li>
+                                        <li><strong>Linkerd</strong> — Lightweight service mesh</li>
+                                        <li><strong>MuleSoft</strong> — Integration platform</li>
+                                        <li><strong>Apache Camel</strong> — Integration framework</li>
+                                        <li><strong>WSO2</strong> — Open source ESB</li>
+                                    </ul>
+                                    <div class="key-concept">
+                                        <strong>📌 Service Mesh ทำอะไร:</strong> Traffic management, Security (mTLS), Observability, Retry/Timeout policies
+                                    </div>
+                                </div>
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">🔍</div>
+                                    <h4>Service Discovery & Config</h4>
+                                    <ul>
+                                        <li><strong>Consul</strong> — Service discovery + KV store</li>
+                                        <li><strong>etcd</strong> — Distributed KV (K8s uses)</li>
+                                        <li><strong>Spring Cloud Config</strong></li>
+                                        <li><strong>HashiCorp Vault</strong> — Secrets management</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="layer-connection">
+                        <div class="connection-line"></div>
+                        <div class="connection-label">JDBC, ORM, Connection Pool</div>
+                    </div>
+
+                    <!-- Layer 5: Data Layer -->
+                    <div class="arch-layer" data-layer="data" id="layer-data">
+                        <div class="layer-header">
+                            <div class="layer-icon">💾</div>
+                            <div class="layer-title">
+                                <h3>Layer 5: Data Layer</h3>
+                                <span class="layer-tag partial">⚡ รู้บางส่วน</span>
+                            </div>
+                            <button class="layer-expand" aria-label="Expand layer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                        </div>
+                        <div class="layer-content">
+                            <div class="layer-desc">
+                                <p>ไม่ใช่แค่ RDBMS — ยังรวมถึง NoSQL, Data Lake, Search Engine, Object Storage</p>
+                            </div>
+                            <div class="tech-grid">
+                                <div class="tech-card">
+                                    <div class="tech-icon">🗃️</div>
+                                    <h4>Relational DB (SQL)</h4>
+                                    <ul>
+                                        <li>Oracle / PostgreSQL / MySQL</li>
+                                        <li>SQL Server / MariaDB</li>
+                                        <li>Cloud: RDS, Cloud SQL, Azure SQL</li>
+                                    </ul>
+                                </div>
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">📊</div>
+                                    <h4>NoSQL & NewSQL</h4>
+                                    <ul>
+                                        <li><strong>MongoDB</strong> — Document store</li>
+                                        <li><strong>Cassandra</strong> — Wide-column (high write)</li>
+                                        <li><strong>DynamoDB</strong> — AWS managed KV</li>
+                                        <li><strong>CockroachDB</strong> — Distributed SQL</li>
+                                        <li><strong>Elasticsearch</strong> — Search & analytics</li>
+                                    </ul>
+                                    <div class="key-concept">
+                                        <strong>📌 CAP Theorem:</strong> ระบบ distributed เลือกได้แค่ 2 จาก 3: Consistency, Availability, Partition Tolerance
+                                    </div>
+                                </div>
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">🏔️</div>
+                                    <h4>Data Lake & Warehouse</h4>
+                                    <ul>
+                                        <li><strong>BigQuery</strong> — Google serverless DW</li>
+                                        <li><strong>Snowflake</strong> — Cloud data platform</li>
+                                        <li><strong>AWS Redshift</strong> — Columnar DW</li>
+                                        <li><strong>Delta Lake</strong> — Open format lake</li>
+                                        <li><strong>Apache Spark</strong> — Big data processing</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="layer-connection">
+                        <div class="connection-line"></div>
+                        <div class="connection-label">VM, Container, Serverless Runtime</div>
+                    </div>
+
+                    <!-- Layer 6: Infrastructure -->
+                    <div class="arch-layer" data-layer="infra" id="layer-infra">
+                        <div class="layer-header">
+                            <div class="layer-icon">🏢</div>
+                            <div class="layer-title">
+                                <h3>Layer 6: Infrastructure / Cloud Platform</h3>
+                                <span class="layer-tag need-learn">📚 ต้องเรียนรู้เพิ่ม</span>
+                            </div>
+                            <button class="layer-expand" aria-label="Expand layer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                        </div>
+                        <div class="layer-content">
+                            <div class="layer-desc">
+                                <p><strong>ฐานรากของทุกอย่าง</strong> — Compute, Storage, Network ทั้ง On-premise และ Cloud</p>
+                            </div>
+                            <div class="tech-grid">
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">🐳</div>
+                                    <h4>Container & Orchestration</h4>
+                                    <ul>
+                                        <li><strong>Docker</strong> — Container runtime</li>
+                                        <li><strong>Kubernetes (K8s)</strong> — Orchestration</li>
+                                        <li><strong>OpenShift</strong> — Enterprise K8s (Red Hat)</li>
+                                        <li><strong>EKS/AKS/GKE</strong> — Managed K8s</li>
+                                        <li><strong>Docker Compose</strong> — Local dev</li>
+                                    </ul>
+                                    <div class="key-concept">
+                                        <strong>📌 K8s Core:</strong> Pod, Service, Deployment, ConfigMap, Secret, Ingress, Namespace, HPA
+                                    </div>
+                                </div>
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">☁️</div>
+                                    <h4>Cloud Providers</h4>
+                                    <ul>
+                                        <li><strong>AWS</strong> — ใหญ่สุด, service มากสุด</li>
+                                        <li><strong>Azure</strong> — Enterprise, Microsoft ecosystem</li>
+                                        <li><strong>GCP</strong> — Data/AI, Kubernetes native</li>
+                                        <li><strong>Alibaba Cloud</strong> — China market</li>
+                                    </ul>
+                                    <div class="key-concept">
+                                        <strong>📌 Cloud Models:</strong> IaaS (VM), PaaS (App Service), SaaS (Office365), FaaS (Lambda)
+                                    </div>
+                                </div>
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">🔧</div>
+                                    <h4>Infrastructure as Code (IaC)</h4>
+                                    <ul>
+                                        <li><strong>Terraform</strong> — Multi-cloud IaC</li>
+                                        <li><strong>Pulumi</strong> — IaC with real code</li>
+                                        <li><strong>CloudFormation</strong> — AWS native</li>
+                                        <li><strong>Ansible</strong> — Configuration management</li>
+                                        <li><strong>Helm</strong> — K8s package manager</li>
+                                    </ul>
+                                </div>
+                                <div class="tech-card highlight-card">
+                                    <div class="tech-icon">🔄</div>
+                                    <h4>CI/CD & DevOps</h4>
+                                    <ul>
+                                        <li><strong>GitLab CI/CD</strong> — All-in-one</li>
+                                        <li><strong>GitHub Actions</strong></li>
+                                        <li><strong>Jenkins</strong> — Traditional CI</li>
+                                        <li><strong>ArgoCD</strong> — GitOps for K8s</li>
+                                        <li><strong>Tekton</strong> — Cloud native CI/CD</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cross-cutting Concerns -->
+            <div class="crosscutting-section">
+                <h3 class="crosscutting-title">🔀 Cross-cutting Concerns (ทุก Layer ต้องมี)</h3>
+                <div class="crosscutting-grid">
+                    <div class="cc-card">
+                        <div class="cc-icon">📊</div>
+                        <h4>Observability</h4>
+                        <p>Logging (ELK), Metrics (Prometheus/Grafana), Tracing (Jaeger/Zipkin)</p>
+                    </div>
+                    <div class="cc-card">
+                        <div class="cc-icon">🔐</div>
+                        <h4>Security</h4>
+                        <p>IAM, OAuth2/OIDC, mTLS, Encryption at rest/transit, RBAC</p>
+                    </div>
+                    <div class="cc-card">
+                        <div class="cc-icon">📈</div>
+                        <h4>Scalability</h4>
+                        <p>Horizontal/Vertical Scaling, Auto-scaling, Sharding, Partitioning</p>
+                    </div>
+                    <div class="cc-card">
+                        <div class="cc-icon">🔄</div>
+                        <h4>Reliability</h4>
+                        <p>HA, DR, Backup/Recovery, Chaos Engineering, SLA/SLO/SLI</p>
+                    </div>
+                    <div class="cc-card">
+                        <div class="cc-icon">🏗️</div>
+                        <h4>Governance</h4>
+                        <p>API Versioning, Documentation, Standards, Compliance (PCI-DSS, PDPA)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Types Section -->
+    <section id="project-types" class="section project-types-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">🎯 Project Types</div>
+                <h2>ประเภทงาน <span class="gradient-text">ที่พบบ่อย</span></h2>
+                <p>เข้าใจ scope และ approach ของแต่ละประเภทงาน</p>
+            </div>
+
+            <div class="project-tabs">
+                <button class="project-tab active" data-project="migration">🔄 Migration</button>
+                <button class="project-tab" data-project="transformation">🦋 Transformation</button>
+                <button class="project-tab" data-project="redesign">🔨 Re-design</button>
+                <button class="project-tab" data-project="newapp">🆕 New Application</button>
+            </div>
+
+            <!-- Migration -->
+            <div class="project-content active" id="project-migration">
+                <div class="project-header-card">
+                    <h3>🔄 Migration — ย้ายระบบ</h3>
+                    <p>ย้ายระบบจาก environment เดิม ไปยัง environment ใหม่ โดยอาจมีหรือไม่มีการเปลี่ยนแปลง technology</p>
+                </div>
+                <div class="strategy-grid">
+                    <div class="strategy-card" data-strategy="rehost">
+                        <div class="strategy-header">
+                            <span class="strategy-level easy">ง่าย</span>
+                            <h4>1. Rehost (Lift & Shift)</h4>
+                        </div>
+                        <div class="strategy-body">
+                            <p><strong>คืออะไร:</strong> ย้ายระบบทั้งก้อนไป cloud โดยไม่แก้ code</p>
+                            <div class="strategy-example">
+                                <strong>ตัวอย่าง:</strong> ย้าย VM จาก On-premise ไป AWS EC2
+                            </div>
+                            <div class="strategy-checklist">
+                                <h5>สิ่งที่ต้องพิจารณา:</h5>
+                                <ul>
+                                    <li>Network connectivity (VPN/Direct Connect)</li>
+                                    <li>Data migration strategy (cutover/parallel run)</li>
+                                    <li>DNS/IP changes</li>
+                                    <li>License compatibility</li>
+                                    <li>Performance baseline comparison</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="strategy-card" data-strategy="replatform">
+                        <div class="strategy-header">
+                            <span class="strategy-level medium">ปานกลาง</span>
+                            <h4>2. Replatform (Lift, Tinker & Shift)</h4>
+                        </div>
+                        <div class="strategy-body">
+                            <p><strong>คืออะไร:</strong> ย้ายพร้อมปรับ platform บางส่วน เช่น เปลี่ยน DB, ใช้ managed service</p>
+                            <div class="strategy-example">
+                                <strong>ตัวอย่าง:</strong> ย้าย Oracle DB ไปเป็น AWS RDS PostgreSQL, ย้าย app ขึ้น container
+                            </div>
+                            <div class="strategy-checklist">
+                                <h5>สิ่งที่ต้องพิจารณา:</h5>
+                                <ul>
+                                    <li>Database compatibility (SQL syntax, stored procedures)</li>
+                                    <li>Connection string / driver changes</li>
+                                    <li>OS-specific dependencies</li>
+                                    <li>Containerization readiness</li>
+                                    <li>Managed service limitations</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="strategy-card" data-strategy="refactor">
+                        <div class="strategy-header">
+                            <span class="strategy-level hard">ยาก</span>
+                            <h4>3. Refactor / Re-architect</h4>
+                        </div>
+                        <div class="strategy-body">
+                            <p><strong>คืออะไร:</strong> ปรับ architecture ใหม่ เช่น Monolith → Microservices, ใช้ cloud-native services</p>
+                            <div class="strategy-example">
+                                <strong>ตัวอย่าง:</strong> แตก Monolithic Java app เป็น Microservices บน Kubernetes
+                            </div>
+                            <div class="strategy-checklist">
+                                <h5>สิ่งที่ต้องพิจารณา:</h5>
+                                <ul>
+                                    <li>Domain-Driven Design (DDD) สำหรับ service boundaries</li>
+                                    <li>Data decomposition strategy</li>
+                                    <li>Inter-service communication (sync vs async)</li>
+                                    <li>Distributed transaction management</li>
+                                    <li>Testing strategy (contract testing)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="strategy-card" data-strategy="others">
+                        <div class="strategy-header">
+                            <span class="strategy-level varies">แล้วแต่</span>
+                            <h4>4-6. Retire, Retain, Repurchase</h4>
+                        </div>
+                        <div class="strategy-body">
+                            <p><strong>Retire:</strong> ปลดระบบที่ไม่ใช้แล้ว</p>
+                            <p><strong>Retain:</strong> เก็บไว้ที่เดิม (ยังไม่พร้อมย้าย)</p>
+                            <p><strong>Repurchase:</strong> เปลี่ยนไปใช้ SaaS แทน</p>
+                            <div class="strategy-example">
+                                <strong>ตัวอย่าง Repurchase:</strong> ย้ายจาก custom CRM ไปใช้ Salesforce
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Migration Process -->
+                <div class="process-flow">
+                    <h4>📋 Migration Process Overview</h4>
+                    <div class="flow-steps">
+                        <div class="flow-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h5>Discovery & Assessment</h5>
+                                <p>สำรวจระบบปัจจุบัน, dependency mapping, TCO analysis</p>
+                            </div>
+                        </div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h5>Planning & Design</h5>
+                                <p>เลือก migration strategy, target architecture, timeline</p>
+                            </div>
+                        </div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h5>Build & Test</h5>
+                                <p>สร้าง target environment, migrate data, test ครบ</p>
+                            </div>
+                        </div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h5>Cutover & Go-Live</h5>
+                                <p>Switch traffic, monitor, rollback plan</p>
+                            </div>
+                        </div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">
+                            <div class="step-number">5</div>
+                            <div class="step-content">
+                                <h5>Optimize</h5>
+                                <p>Performance tuning, cost optimization, decommission old</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transformation -->
+            <div class="project-content" id="project-transformation">
+                <div class="project-header-card">
+                    <h3>🦋 Digital Transformation</h3>
+                    <p>การเปลี่ยนแปลงครั้งใหญ่ที่ครอบคลุมทั้ง Technology, Process, และ People</p>
+                </div>
+                <div class="transformation-pillars">
+                    <div class="pillar-card">
+                        <div class="pillar-icon">💻</div>
+                        <h4>Technology</h4>
+                        <ul>
+                            <li>Legacy modernization</li>
+                            <li>Cloud adoption</li>
+                            <li>API-first strategy</li>
+                            <li>Data platform modernization</li>
+                            <li>AI/ML integration</li>
+                        </ul>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon">🔄</div>
+                        <h4>Process</h4>
+                        <ul>
+                            <li>Agile/DevOps adoption</li>
+                            <li>CI/CD pipeline automation</li>
+                            <li>Infrastructure as Code</li>
+                            <li>Site Reliability Engineering</li>
+                            <li>GitOps workflow</li>
+                        </ul>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon">👥</div>
+                        <h4>People</h4>
+                        <ul>
+                            <li>Upskilling & training</li>
+                            <li>Cross-functional teams</li>
+                            <li>Platform engineering team</li>
+                            <li>Cloud Center of Excellence</li>
+                            <li>Change management</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="transformation-approach">
+                    <h4>🎯 Transformation Approach ที่ SA ต้องวางแผน</h4>
+                    <div class="approach-grid">
+                        <div class="approach-item">
+                            <h5>1. Current State Assessment</h5>
+                            <p>Application portfolio analysis, technical debt inventory, architecture maturity assessment</p>
+                        </div>
+                        <div class="approach-item">
+                            <h5>2. Target State Design</h5>
+                            <p>Reference architecture, technology selection, cloud strategy (hybrid/multi-cloud)</p>
+                        </div>
+                        <div class="approach-item">
+                            <h5>3. Roadmap & Prioritization</h5>
+                            <p>Wave planning, dependency mapping, quick wins identification, risk mitigation</p>
+                        </div>
+                        <div class="approach-item">
+                            <h5>4. Execution & Governance</h5>
+                            <p>Architecture review board, design patterns library, shared services platform</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Re-design -->
+            <div class="project-content" id="project-redesign">
+                <div class="project-header-card">
+                    <h3>🔨 Application Re-design</h3>
+                    <p>ออกแบบ application ใหม่จาก architecture เดิม โดยอ้างอิง business requirement เดิม + ใหม่</p>
+                </div>
+                <div class="redesign-scenarios">
+                    <div class="scenario-card">
+                        <h4>🏛️ → 🧩 Monolith to Microservices</h4>
+                        <div class="scenario-details">
+                            <div class="scenario-before">
+                                <h5>Before</h5>
+                                <ul>
+                                    <li>Single WAR/EAR deployment</li>
+                                    <li>Shared database</li>
+                                    <li>Tightly coupled modules</li>
+                                    <li>Scale entire application</li>
+                                </ul>
+                            </div>
+                            <div class="scenario-arrow">→</div>
+                            <div class="scenario-after">
+                                <h5>After</h5>
+                                <ul>
+                                    <li>Independent deployable services</li>
+                                    <li>Database per service</li>
+                                    <li>API-based communication</li>
+                                    <li>Scale individual services</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="key-concept">
+                            <strong>📌 สิ่งที่ต้องเพิ่มเข้ามา:</strong> API Gateway, Service Discovery, Message Queue, Distributed Tracing, Container Orchestration
+                        </div>
+                    </div>
+                    <div class="scenario-card">
+                        <h4>🖥️ → ☁️ On-premise to Cloud Native</h4>
+                        <div class="scenario-details">
+                            <div class="scenario-before">
+                                <h5>Before</h5>
+                                <ul>
+                                    <li>Physical/Virtual servers</li>
+                                    <li>Manual provisioning</li>
+                                    <li>Static scaling</li>
+                                    <li>Vendor-specific middleware</li>
+                                </ul>
+                            </div>
+                            <div class="scenario-arrow">→</div>
+                            <div class="scenario-after">
+                                <h5>After</h5>
+                                <ul>
+                                    <li>Containers on Kubernetes</li>
+                                    <li>Infrastructure as Code</li>
+                                    <li>Auto-scaling</li>
+                                    <li>Cloud-managed services</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="key-concept">
+                            <strong>📌 สิ่งที่ต้องเพิ่มเข้ามา:</strong> Docker/K8s, Terraform, CI/CD Pipeline, Cloud IAM, Monitoring Stack
+                        </div>
+                    </div>
+                    <div class="scenario-card">
+                        <h4>🔗 → 📡 Batch to Real-time</h4>
+                        <div class="scenario-details">
+                            <div class="scenario-before">
+                                <h5>Before</h5>
+                                <ul>
+                                    <li>Batch processing (ETL)</li>
+                                    <li>Scheduled jobs</li>
+                                    <li>Delayed data availability</li>
+                                    <li>File-based integration</li>
+                                </ul>
+                            </div>
+                            <div class="scenario-arrow">→</div>
+                            <div class="scenario-after">
+                                <h5>After</h5>
+                                <ul>
+                                    <li>Event streaming (Kafka)</li>
+                                    <li>Real-time processing</li>
+                                    <li>Immediate data availability</li>
+                                    <li>Event-driven integration</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="key-concept">
+                            <strong>📌 สิ่งที่ต้องเพิ่มเข้ามา:</strong> Kafka/Event Hub, Stream Processing (Flink/Spark Streaming), CDC (Change Data Capture)
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- New Application -->
+            <div class="project-content" id="project-newapp">
+                <div class="project-header-card">
+                    <h3>🆕 New Application Development</h3>
+                    <p>สร้าง application ใหม่ตั้งแต่ต้น — ได้เปรียบตรงที่เลือก technology ได้อิสระ</p>
+                </div>
+                <div class="newapp-framework">
+                    <h4>📐 Architecture Decision Framework</h4>
+                    <div class="decision-grid">
+                        <div class="decision-card">
+                            <h5>🤔 ถามตัวเองก่อนออกแบบ</h5>
+                            <div class="decision-questions">
+                                <div class="dq-item">
+                                    <strong>Users:</strong> กี่คน? Growth rate?
+                                </div>
+                                <div class="dq-item">
+                                    <strong>Availability:</strong> 99.9%? 99.99%? (3 nines vs 4 nines)
+                                </div>
+                                <div class="dq-item">
+                                    <strong>Latency:</strong> ต้อง response ภายในกี่ ms?
+                                </div>
+                                <div class="dq-item">
+                                    <strong>Data:</strong> ข้อมูลกี่ GB/TB? Structured/Unstructured?
+                                </div>
+                                <div class="dq-item">
+                                    <strong>Integration:</strong> เชื่อมกับกี่ระบบ?
+                                </div>
+                                <div class="dq-item">
+                                    <strong>Compliance:</strong> PDPA, PCI-DSS, ISO27001?
+                                </div>
+                                <div class="dq-item">
+                                    <strong>Team:</strong> ทีมมี skill อะไร? กี่คน?
+                                </div>
+                                <div class="dq-item">
+                                    <strong>Budget:</strong> CAPEX vs OPEX?
+                                </div>
+                            </div>
+                        </div>
+                        <div class="decision-card">
+                            <h5>🏗️ Technology Selection Matrix</h5>
+                            <table class="tech-matrix">
+                                <thead>
+                                    <tr>
+                                        <th>ด้าน</th>
+                                        <th>Small Scale</th>
+                                        <th>Large Scale</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Backend</td>
+                                        <td>Spring Boot + Monolith</td>
+                                        <td>Microservices + K8s</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Database</td>
+                                        <td>PostgreSQL / MySQL</td>
+                                        <td>PostgreSQL + Redis + Elasticsearch</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Infra</td>
+                                        <td>Single server / PaaS</td>
+                                        <td>Multi-AZ, Auto-scaling</td>
+                                    </tr>
+                                    <tr>
+                                        <td>CI/CD</td>
+                                        <td>GitHub Actions</td>
+                                        <td>GitLab + ArgoCD + Helm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Monitoring</td>
+                                        <td>Basic logging</td>
+                                        <td>ELK + Prometheus + Grafana + Jaeger</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cloud Deep Dive Section -->
+    <section id="cloud" class="section cloud-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">☁️ Deep Dive</div>
+                <h2>Cloud & Infrastructure <span class="gradient-text">เจาะลึก</span></h2>
+                <p>เปรียบเทียบ Cloud Providers และเข้าใจ service categories หลัก</p>
+            </div>
+
+            <!-- Cloud Comparison -->
+            <div class="cloud-comparison">
+                <h3>☁️ Cloud Service Mapping (AWS vs Azure vs GCP)</h3>
+                <div class="comparison-table-wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>AWS</th>
+                                <th>Azure</th>
+                                <th>GCP</th>
+                                <th>หน้าที่</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="cat-compute">
+                                <td><strong>Compute (VM)</strong></td>
+                                <td>EC2</td>
+                                <td>Virtual Machines</td>
+                                <td>Compute Engine</td>
+                                <td>Virtual server instances</td>
+                            </tr>
+                            <tr class="cat-compute">
+                                <td><strong>Serverless</strong></td>
+                                <td>Lambda</td>
+                                <td>Functions</td>
+                                <td>Cloud Functions</td>
+                                <td>Event-driven code execution</td>
+                            </tr>
+                            <tr class="cat-compute">
+                                <td><strong>Container</strong></td>
+                                <td>EKS / ECS</td>
+                                <td>AKS</td>
+                                <td>GKE</td>
+                                <td>Managed Kubernetes</td>
+                            </tr>
+                            <tr class="cat-compute">
+                                <td><strong>PaaS</strong></td>
+                                <td>Elastic Beanstalk</td>
+                                <td>App Service</td>
+                                <td>App Engine</td>
+                                <td>Managed app hosting</td>
+                            </tr>
+                            <tr class="cat-storage">
+                                <td><strong>Object Storage</strong></td>
+                                <td>S3</td>
+                                <td>Blob Storage</td>
+                                <td>Cloud Storage</td>
+                                <td>Unstructured data storage</td>
+                            </tr>
+                            <tr class="cat-storage">
+                                <td><strong>Block Storage</strong></td>
+                                <td>EBS</td>
+                                <td>Managed Disks</td>
+                                <td>Persistent Disk</td>
+                                <td>VM disk volumes</td>
+                            </tr>
+                            <tr class="cat-db">
+                                <td><strong>SQL Database</strong></td>
+                                <td>RDS / Aurora</td>
+                                <td>SQL Database</td>
+                                <td>Cloud SQL / Spanner</td>
+                                <td>Managed relational DB</td>
+                            </tr>
+                            <tr class="cat-db">
+                                <td><strong>NoSQL</strong></td>
+                                <td>DynamoDB</td>
+                                <td>Cosmos DB</td>
+                                <td>Firestore / Bigtable</td>
+                                <td>Managed NoSQL DB</td>
+                            </tr>
+                            <tr class="cat-db">
+                                <td><strong>Cache</strong></td>
+                                <td>ElastiCache</td>
+                                <td>Cache for Redis</td>
+                                <td>Memorystore</td>
+                                <td>In-memory caching</td>
+                            </tr>
+                            <tr class="cat-network">
+                                <td><strong>VPC/Network</strong></td>
+                                <td>VPC</td>
+                                <td>Virtual Network</td>
+                                <td>VPC</td>
+                                <td>Virtual private network</td>
+                            </tr>
+                            <tr class="cat-network">
+                                <td><strong>CDN</strong></td>
+                                <td>CloudFront</td>
+                                <td>Front Door</td>
+                                <td>Cloud CDN</td>
+                                <td>Content delivery</td>
+                            </tr>
+                            <tr class="cat-network">
+                                <td><strong>DNS</strong></td>
+                                <td>Route 53</td>
+                                <td>DNS</td>
+                                <td>Cloud DNS</td>
+                                <td>Domain name service</td>
+                            </tr>
+                            <tr class="cat-integration">
+                                <td><strong>Message Queue</strong></td>
+                                <td>SQS / SNS</td>
+                                <td>Service Bus</td>
+                                <td>Pub/Sub</td>
+                                <td>Async messaging</td>
+                            </tr>
+                            <tr class="cat-integration">
+                                <td><strong>API Gateway</strong></td>
+                                <td>API Gateway</td>
+                                <td>API Management</td>
+                                <td>API Gateway</td>
+                                <td>API management</td>
+                            </tr>
+                            <tr class="cat-security">
+                                <td><strong>IAM</strong></td>
+                                <td>IAM</td>
+                                <td>Entra ID (AD)</td>
+                                <td>IAM</td>
+                                <td>Identity management</td>
+                            </tr>
+                            <tr class="cat-security">
+                                <td><strong>Secrets</strong></td>
+                                <td>Secrets Manager</td>
+                                <td>Key Vault</td>
+                                <td>Secret Manager</td>
+                                <td>Secrets management</td>
+                            </tr>
+                            <tr class="cat-monitoring">
+                                <td><strong>Monitoring</strong></td>
+                                <td>CloudWatch</td>
+                                <td>Monitor</td>
+                                <td>Cloud Monitoring</td>
+                                <td>Metrics & alerts</td>
+                            </tr>
+                            <tr class="cat-monitoring">
+                                <td><strong>Logging</strong></td>
+                                <td>CloudWatch Logs</td>
+                                <td>Log Analytics</td>
+                                <td>Cloud Logging</td>
+                                <td>Centralized logging</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Network Architecture -->
+            <div class="network-arch">
+                <h3>🌐 Network Architecture — สิ่งที่ SA ต้องเข้าใจ</h3>
+                <div class="network-grid">
+                    <div class="network-card">
+                        <h4>VPC / Virtual Network</h4>
+                        <div class="network-diagram-text">
+                            <pre>
+┌─────────────────────────────────────┐
+│  VPC (10.0.0.0/16)                  │
+│  ┌──────────┐  ┌──────────────────┐ │
+│  │ Public   │  │ Private Subnet   │ │
+│  │ Subnet   │  │ (App + DB)       │ │
+│  │ (LB/NAT)│  │                  │ │
+│  └──────────┘  └──────────────────┘ │
+│  ┌──────────────────────────────┐   │
+│  │ Security Groups / NACLs      │   │
+│  └──────────────────────────────┘   │
+└─────────────────────────────────────┘
+            </pre>
+                        </div>
+                        <ul>
+                            <li><strong>Public Subnet</strong> — มี Internet Gateway, Load Balancer</li>
+                            <li><strong>Private Subnet</strong> — App servers, Database</li>
+                            <li><strong>Security Group</strong> — Firewall rules (stateful)</li>
+                            <li><strong>NACL</strong> — Network ACL (stateless)</li>
+                            <li><strong>NAT Gateway</strong> — Private subnet ออก internet</li>
+                        </ul>
+                    </div>
+                    <div class="network-card">
+                        <h4>Hybrid Connectivity</h4>
+                        <ul>
+                            <li><strong>VPN (Site-to-Site)</strong> — เชื่อม on-premise ↔ cloud ผ่าน internet encrypted tunnel</li>
+                            <li><strong>Direct Connect / ExpressRoute</strong> — เชื่อมตรง dedicated line (ไว้กว่า, แพงกว่า)</li>
+                            <li><strong>Transit Gateway</strong> — Hub สำหรับเชื่อมหลาย VPC</li>
+                            <li><strong>Peering</strong> — VPC-to-VPC connection</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Middleware Deep Dive -->
+    <section id="middleware" class="section middleware-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">🔌 Deep Dive</div>
+                <h2>Middleware & Integration <span class="gradient-text">เจาะลึก</span></h2>
+                <p>เข้าใจ Middleware แต่ละประเภท — เมื่อไหร่ใช้ ทำไมต้องใช้</p>
+            </div>
+
+            <div class="middleware-categories">
+                <!-- Message Queue Deep Dive -->
+                <div class="mw-category">
+                    <div class="mw-header" data-mw="mq">
+                        <div class="mw-icon">📨</div>
+                        <h3>Message Queue & Event Streaming</h3>
+                        <span class="mw-expand-icon">+</span>
+                    </div>
+                    <div class="mw-body" id="mw-mq">
+                        <div class="mw-explanation">
+                            <div class="mw-analogy">
+                                <h4>🍽️ เปรียบเทียบให้เข้าใจง่าย</h4>
+                                <p><strong>Message Queue</strong> เหมือน <strong>ร้านอาหารที่มีคิว</strong>:</p>
+                                <ul>
+                                    <li>ลูกค้า (Producer) สั่งอาหาร → ใบสั่ง (Message) ไปเข้าคิว</li>
+                                    <li>พ่อครัว (Consumer) หยิบใบสั่งจากคิวมาทำทีละใบ</li>
+                                    <li>ถ้าพ่อครัวไม่ว่าง → ใบสั่งรอในคิว (Buffer)</li>
+                                    <li>ลูกค้าไม่ต้องรอ → กลับไปทำอย่างอื่นได้ (Async)</li>
+                                </ul>
+                            </div>
+                            <div class="mw-comparison">
+                                <h4>⚔️ Kafka vs RabbitMQ — เลือกอะไร?</h4>
+                                <table class="mw-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Feature</th>
+                                            <th>Apache Kafka</th>
+                                            <th>RabbitMQ</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>Pattern</td><td>Event Streaming (Log)</td><td>Message Broker (Queue)</td></tr>
+                                        <tr><td>Throughput</td><td>สูงมาก (millions/sec)</td><td>ปานกลาง (tens of thousands)</td></tr>
+                                        <tr><td>Message Retention</td><td>เก็บได้นาน (configurable)</td><td>ลบหลัง consume</td></tr>
+                                        <tr><td>Consumer Model</td><td>Pull (consumer ดึงเอง)</td><td>Push (broker ส่งให้)</td></tr>
+                                        <tr><td>Ordering</td><td>Per partition</td><td>Per queue</td></tr>
+                                        <tr><td>Use Case</td><td>Event sourcing, data pipeline, log aggregation</td><td>Task queue, RPC, simple pub/sub</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="mw-usecase">
+                                <h4>🎯 เมื่อไหร่ต้องใช้ Message Queue</h4>
+                                <div class="usecase-grid">
+                                    <div class="usecase-item">
+                                        <strong>1. Async Processing</strong>
+                                        <p>ส่ง email, generate report, process payment → ไม่ต้อง block user</p>
+                                    </div>
+                                    <div class="usecase-item">
+                                        <strong>2. Decouple Services</strong>
+                                        <p>Service A ไม่ต้องรู้จัก Service B → สื่อสารผ่าน queue</p>
+                                    </div>
+                                    <div class="usecase-item">
+                                        <strong>3. Peak Load Buffering</strong>
+                                        <p>Flash sale → request เข้ามากแต่ queue รับไว้ก่อน</p>
+                                    </div>
+                                    <div class="usecase-item">
+                                        <strong>4. Event-Driven Architecture</strong>
+                                        <p>Order created → Inventory updated → Payment processed → Notification sent</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cache Deep Dive -->
+                <div class="mw-category">
+                    <div class="mw-header" data-mw="cache">
+                        <div class="mw-icon">⚡</div>
+                        <h3>Caching Strategies</h3>
+                        <span class="mw-expand-icon">+</span>
+                    </div>
+                    <div class="mw-body" id="mw-cache">
+                        <div class="mw-explanation">
+                            <div class="mw-analogy">
+                                <h4>🍽️ เปรียบเทียบให้เข้าใจง่าย</h4>
+                                <p><strong>Cache</strong> เหมือน <strong>ตู้เย็นที่บ้าน</strong>:</p>
+                                <ul>
+                                    <li>แทนที่จะไปซื้อของที่ตลาด (Database) ทุกครั้ง</li>
+                                    <li>เก็บของที่ใช้บ่อยไว้ในตู้เย็น (Cache)</li>
+                                    <li>หยิบจากตู้เย็นเร็วกว่าไปตลาดมาก</li>
+                                    <li>แต่ต้องคอยเช็คว่าของยังสดอยู่ไหม (TTL/Invalidation)</li>
+                                </ul>
+                            </div>
+                            <div class="cache-strategies">
+                                <h4>📋 Cache Patterns ที่ต้องรู้</h4>
+                                <div class="cache-pattern-grid">
+                                    <div class="cache-pattern">
+                                        <h5>Cache-Aside (Lazy Loading)</h5>
+                                        <p>App ถาม cache ก่อน → miss → ไปถาม DB → เก็บลง cache</p>
+                                        <div class="pattern-flow">App → Cache? → Miss → DB → Write Cache</div>
+                                    </div>
+                                    <div class="cache-pattern">
+                                        <h5>Write-Through</h5>
+                                        <p>เขียน cache + DB พร้อมกัน → cache ตรงเสมอ แต่ write ช้า</p>
+                                        <div class="pattern-flow">App → Cache + DB (sync)</div>
+                                    </div>
+                                    <div class="cache-pattern">
+                                        <h5>Write-Behind (Write-Back)</h5>
+                                        <p>เขียน cache ก่อน → batch write ลง DB ทีหลัง → write เร็วแต่เสี่ยงข้อมูลหาย</p>
+                                        <div class="pattern-flow">App → Cache → DB (async batch)</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Container & K8s Deep Dive -->
+                <div class="mw-category">
+                    <div class="mw-header" data-mw="container">
+                        <div class="mw-icon">🐳</div>
+                        <h3>Container & Kubernetes 101</h3>
+                        <span class="mw-expand-icon">+</span>
+                    </div>
+                    <div class="mw-body" id="mw-container">
+                        <div class="mw-explanation">
+                            <div class="mw-analogy">
+                                <h4>📦 เปรียบเทียบให้เข้าใจง่าย</h4>
+                                <p><strong>Container</strong> เหมือน <strong>ตู้คอนเทนเนอร์ขนส่ง</strong>:</p>
+                                <ul>
+                                    <li><strong>Docker Image</strong> = แบบพิมพ์เขียวตู้คอนเทนเนอร์</li>
+                                    <li><strong>Container</strong> = ตู้คอนเทนเนอร์จริง (runtime instance)</li>
+                                    <li><strong>Kubernetes</strong> = ท่าเรือ + ผู้จัดการท่าเรือ (orchestrator)</li>
+                                    <li><strong>Pod</strong> = เรือ 1 ลำ (มีได้หลาย container)</li>
+                                    <li><strong>Node</strong> = ท่าเรือ 1 แห่ง (server 1 ตัว)</li>
+                                    <li><strong>Cluster</strong> = กลุ่มท่าเรือทั้งหมด</li>
+                                </ul>
+                            </div>
+                            <div class="k8s-objects">
+                                <h4>🧩 K8s Objects ที่ SA ต้องเข้าใจ</h4>
+                                <div class="k8s-grid">
+                                    <div class="k8s-item">
+                                        <strong>Pod</strong>
+                                        <p>หน่วยเล็กสุดใน K8s, มี 1+ containers</p>
+                                    </div>
+                                    <div class="k8s-item">
+                                        <strong>Deployment</strong>
+                                        <p>จัดการ Pod replicas, rolling updates</p>
+                                    </div>
+                                    <div class="k8s-item">
+                                        <strong>Service</strong>
+                                        <p>Internal load balancer, DNS name ให้ pods</p>
+                                    </div>
+                                    <div class="k8s-item">
+                                        <strong>Ingress</strong>
+                                        <p>External HTTP routing, SSL termination</p>
+                                    </div>
+                                    <div class="k8s-item">
+                                        <strong>ConfigMap</strong>
+                                        <p>Configuration data (env vars, files)</p>
+                                    </div>
+                                    <div class="k8s-item">
+                                        <strong>Secret</strong>
+                                        <p>Sensitive data (passwords, tokens)</p>
+                                    </div>
+                                    <div class="k8s-item">
+                                        <strong>HPA</strong>
+                                        <p>Horizontal Pod Autoscaler, scale by metrics</p>
+                                    </div>
+                                    <div class="k8s-item">
+                                        <strong>Namespace</strong>
+                                        <p>Virtual cluster, resource isolation</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CI/CD Deep Dive -->
+                <div class="mw-category">
+                    <div class="mw-header" data-mw="cicd">
+                        <div class="mw-icon">🔄</div>
+                        <h3>CI/CD Pipeline</h3>
+                        <span class="mw-expand-icon">+</span>
+                    </div>
+                    <div class="mw-body" id="mw-cicd">
+                        <div class="mw-explanation">
+                            <div class="cicd-pipeline">
+                                <h4>🔧 CI/CD Pipeline ทั่วไป</h4>
+                                <div class="pipeline-flow">
+                                    <div class="pipeline-stage">
+                                        <div class="stage-icon">📝</div>
+                                        <h5>Code</h5>
+                                        <p>Git push</p>
+                                    </div>
+                                    <div class="pipeline-arrow">→</div>
+                                    <div class="pipeline-stage">
+                                        <div class="stage-icon">🔨</div>
+                                        <h5>Build</h5>
+                                        <p>Compile, Docker build</p>
+                                    </div>
+                                    <div class="pipeline-arrow">→</div>
+                                    <div class="pipeline-stage">
+                                        <div class="stage-icon">🧪</div>
+                                        <h5>Test</h5>
+                                        <p>Unit, Integration, E2E</p>
+                                    </div>
+                                    <div class="pipeline-arrow">→</div>
+                                    <div class="pipeline-stage">
+                                        <div class="stage-icon">🔍</div>
+                                        <h5>Scan</h5>
+                                        <p>SAST, SCA, Container scan</p>
+                                    </div>
+                                    <div class="pipeline-arrow">→</div>
+                                    <div class="pipeline-stage">
+                                        <div class="stage-icon">📦</div>
+                                        <h5>Package</h5>
+                                        <p>Push to registry</p>
+                                    </div>
+                                    <div class="pipeline-arrow">→</div>
+                                    <div class="pipeline-stage">
+                                        <div class="stage-icon">🚀</div>
+                                        <h5>Deploy</h5>
+                                        <p>DEV → SIT → UAT → PROD</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="deployment-strategies">
+                                <h4>🎯 Deployment Strategies</h4>
+                                <div class="deploy-grid">
+                                    <div class="deploy-item">
+                                        <h5>Rolling Update</h5>
+                                        <p>ค่อยๆ เปลี่ยนทีละ pod — default ใน K8s, zero downtime</p>
+                                    </div>
+                                    <div class="deploy-item">
+                                        <h5>Blue-Green</h5>
+                                        <p>มี 2 environment — switch traffic ทีเดียว, rollback ง่าย</p>
+                                    </div>
+                                    <div class="deploy-item">
+                                        <h5>Canary</h5>
+                                        <p>ปล่อย traffic 5-10% ไป version ใหม่ก่อน — ลดความเสี่ยง</p>
+                                    </div>
+                                    <div class="deploy-item">
+                                        <h5>A/B Testing</h5>
+                                        <p>Route traffic ตาม user segment — ทดสอบ feature ใหม่</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Path Section -->
+    <section id="roadmap" class="section roadmap-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">🗺️ Learning Path</div>
+                <h2>เส้นทางการเรียนรู้ <span class="gradient-text">สำหรับคุณ</span></h2>
+                <p>Personalized roadmap จาก Java Dev → Full-stack Solution Architect</p>
+            </div>
+
+            <div class="roadmap-timeline">
+                <!-- Phase 1 -->
+                <div class="roadmap-phase">
+                    <div class="phase-marker">
+                        <div class="phase-number">1</div>
+                        <div class="phase-line"></div>
+                    </div>
+                    <div class="phase-content">
+                        <div class="phase-header">
+                            <h3>🐳 Container & Orchestration</h3>
+                            <span class="phase-duration">2-3 สัปดาห์</span>
+                            <span class="phase-priority high">สำคัญมาก</span>
+                        </div>
+                        <div class="phase-body">
+                            <div class="phase-why">
+                                <strong>ทำไมต้องเรียน:</strong> เกือบทุกงาน migration/transformation ใช้ container
+                            </div>
+                            <div class="phase-topics">
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-1-1">
+                                    <label for="topic-1-1">Docker basics: Dockerfile, image, container</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-1-2">
+                                    <label for="topic-1-2">Docker Compose สำหรับ multi-container</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-1-3">
+                                    <label for="topic-1-3">Kubernetes core concepts (Pod, Deployment, Service)</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-1-4">
+                                    <label for="topic-1-4">K8s networking (Ingress, Service types)</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-1-5">
+                                    <label for="topic-1-5">Helm charts basics</label>
+                                </div>
+                            </div>
+                            <div class="phase-resources">
+                                <strong>📚 แนะนำ:</strong> Kubernetes.io tutorials, Docker official docs, "Kubernetes in Action" book
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="roadmap-phase">
+                    <div class="phase-marker">
+                        <div class="phase-number">2</div>
+                        <div class="phase-line"></div>
+                    </div>
+                    <div class="phase-content">
+                        <div class="phase-header">
+                            <h3>☁️ Cloud Fundamentals</h3>
+                            <span class="phase-duration">3-4 สัปดาห์</span>
+                            <span class="phase-priority high">สำคัญมาก</span>
+                        </div>
+                        <div class="phase-body">
+                            <div class="phase-why">
+                                <strong>ทำไมต้องเรียน:</strong> ต้องเลือก cloud service ให้เหมาะกับ solution
+                            </div>
+                            <div class="phase-topics">
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-2-1">
+                                    <label for="topic-2-1">Cloud models: IaaS, PaaS, SaaS, FaaS</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-2-2">
+                                    <label for="topic-2-2">VPC, Subnet, Security Group, NAT Gateway</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-2-3">
+                                    <label for="topic-2-3">Compute options: VM vs Container vs Serverless</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-2-4">
+                                    <label for="topic-2-4">Storage options: Block vs Object vs File</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-2-5">
+                                    <label for="topic-2-5">IAM, Roles, Policies fundamentals</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-2-6">
+                                    <label for="topic-2-6">Managed database services (RDS, Cloud SQL)</label>
+                                </div>
+                            </div>
+                            <div class="phase-resources">
+                                <strong>📚 แนะนำ:</strong> AWS Cloud Practitioner cert, Azure Fundamentals (AZ-900), GCP Cloud Digital Leader
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="roadmap-phase">
+                    <div class="phase-marker">
+                        <div class="phase-number">3</div>
+                        <div class="phase-line"></div>
+                    </div>
+                    <div class="phase-content">
+                        <div class="phase-header">
+                            <h3>🔌 Middleware & Integration</h3>
+                            <span class="phase-duration">2-3 สัปดาห์</span>
+                            <span class="phase-priority medium">สำคัญ</span>
+                        </div>
+                        <div class="phase-body">
+                            <div class="phase-why">
+                                <strong>ทำไมต้องเรียน:</strong> เข้าใจ component ที่เชื่อมระบบ ซึ่งเป็นส่วนสำคัญของ architecture
+                            </div>
+                            <div class="phase-topics">
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-3-1">
+                                    <label for="topic-3-1">Message Queue concepts (Kafka vs RabbitMQ)</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-3-2">
+                                    <label for="topic-3-2">Caching strategies (Redis, cache patterns)</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-3-3">
+                                    <label for="topic-3-3">API Gateway concepts & products</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-3-4">
+                                    <label for="topic-3-4">Service Mesh basics (Istio)</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-3-5">
+                                    <label for="topic-3-5">Load Balancer L4 vs L7</label>
+                                </div>
+                            </div>
+                            <div class="phase-resources">
+                                <strong>📚 แนะนำ:</strong> Confluent Kafka courses (free), Redis University, Spring Cloud documentation
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 4 -->
+                <div class="roadmap-phase">
+                    <div class="phase-marker">
+                        <div class="phase-number">4</div>
+                        <div class="phase-line"></div>
+                    </div>
+                    <div class="phase-content">
+                        <div class="phase-header">
+                            <h3>🔧 DevOps & CI/CD</h3>
+                            <span class="phase-duration">2-3 สัปดาห์</span>
+                            <span class="phase-priority medium">สำคัญ</span>
+                        </div>
+                        <div class="phase-body">
+                            <div class="phase-why">
+                                <strong>ทำไมต้องเรียน:</strong> ทุก project ต้องมี CI/CD, Infrastructure as Code เป็น standard
+                            </div>
+                            <div class="phase-topics">
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-4-1">
+                                    <label for="topic-4-1">CI/CD pipeline design</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-4-2">
+                                    <label for="topic-4-2">GitLab CI/CD or GitHub Actions</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-4-3">
+                                    <label for="topic-4-3">Terraform basics (IaC)</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-4-4">
+                                    <label for="topic-4-4">Deployment strategies (Blue-Green, Canary)</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-4-5">
+                                    <label for="topic-4-5">GitOps concepts (ArgoCD)</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 5 -->
+                <div class="roadmap-phase">
+                    <div class="phase-marker">
+                        <div class="phase-number">5</div>
+                        <div class="phase-line"></div>
+                    </div>
+                    <div class="phase-content">
+                        <div class="phase-header">
+                            <h3>📊 Observability & Security</h3>
+                            <span class="phase-duration">2 สัปดาห์</span>
+                            <span class="phase-priority medium">สำคัญ</span>
+                        </div>
+                        <div class="phase-body">
+                            <div class="phase-why">
+                                <strong>ทำไมต้องเรียน:</strong> SA ต้องวาง monitoring/security architecture ให้ครบ
+                            </div>
+                            <div class="phase-topics">
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-5-1">
+                                    <label for="topic-5-1">3 Pillars: Logs, Metrics, Traces</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-5-2">
+                                    <label for="topic-5-2">ELK Stack / Loki (Logging)</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-5-3">
+                                    <label for="topic-5-3">Prometheus + Grafana (Metrics)</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-5-4">
+                                    <label for="topic-5-4">OAuth2 / OIDC / JWT deep dive</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-5-5">
+                                    <label for="topic-5-5">Zero Trust Architecture concepts</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 6 -->
+                <div class="roadmap-phase">
+                    <div class="phase-marker">
+                        <div class="phase-number">6</div>
+                    </div>
+                    <div class="phase-content">
+                        <div class="phase-header">
+                            <h3>🏆 Architecture Patterns & Pre-sales</h3>
+                            <span class="phase-duration">Ongoing</span>
+                            <span class="phase-priority ongoing">ต่อเนื่อง</span>
+                        </div>
+                        <div class="phase-body">
+                            <div class="phase-why">
+                                <strong>ทำไมต้องเรียน:</strong> ยกระดับจาก "รู้ technology" เป็น "วาง solution ได้"
+                            </div>
+                            <div class="phase-topics">
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-6-1">
+                                    <label for="topic-6-1">Architecture Decision Records (ADR)</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-6-2">
+                                    <label for="topic-6-2">Well-Architected Framework (AWS/Azure/GCP)</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-6-3">
+                                    <label for="topic-6-3">Reference architectures by industry</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-6-4">
+                                    <label for="topic-6-4">Solution proposal writing</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-6-5">
+                                    <label for="topic-6-5">TCO/ROI calculation for proposals</label>
+                                </div>
+                                <div class="topic-item">
+                                    <input type="checkbox" id="topic-6-6">
+                                    <label for="topic-6-6">Presentation & storytelling skills</label>
+                                </div>
+                            </div>
+                            <div class="phase-resources">
+                                <strong>📚 แนะนำ:</strong> AWS Solutions Architect cert, "Fundamentals of Software Architecture" by Mark Richards
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certification Path -->
+            <div class="cert-section">
+                <h3>🎓 Certification Path แนะนำ</h3>
+                <div class="cert-grid">
+                    <div class="cert-card">
+                        <div class="cert-provider aws">AWS</div>
+                        <h4>AWS Solutions Architect - Associate</h4>
+                        <p>ครอบคลุม core services ทั้งหมด, เหมาะสำหรับ SA</p>
+                        <span class="cert-time">⏱️ เตรียมตัว ~2 เดือน</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-provider azure">Azure</div>
+                        <h4>Azure Solutions Architect Expert (AZ-305)</h4>
+                        <p>Design solutions on Azure, เหมาะกับลูกค้า enterprise</p>
+                        <span class="cert-time">⏱️ เตรียมตัว ~3 เดือน</span>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-provider k8s">CKAD</div>
+                        <h4>Certified Kubernetes Application Developer</h4>
+                        <p>K8s hands-on, เหมาะกับ SA ที่ต้องเข้าใจ container platform</p>
+                        <span class="cert-time">⏱️ เตรียมตัว ~1.5 เดือน</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand-icon">SA</div>
+                    <p>Solution Architect Learning Portal</p>
+                    <p class="footer-note">สร้างเพื่อ Minas — จาก Java Dev สู่ Full-stack SA 🚀</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#architecture">Architecture Layers</a>
+                    <a href="#project-types">Project Types</a>
+                    <a href="#cloud">Cloud & Infra</a>
+                    <a href="#middleware">Middleware</a>
+                    <a href="#roadmap">Learning Path</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>💡 Tip: คลิกที่แต่ละ Layer เพื่อดูรายละเอียด | สร้างด้วย ❤️ by Antigravity AI</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
